@@ -1,0 +1,5 @@
+{
+  "name": "Mundum Trail Immersive",
+  "description": "A cinematic digital pilgrimage through Nepal's sacred Mundum Trail with scroll-linked walking animations and Kirat storytelling.",
+  "requestFramePermissions": ["geolocation"]
+}

@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Mundum Trail | Immersive Cultural Trekking & Adventure Tourism in Nepal
+    </title>
+    <meta
+      name="description"
+      content="Explore the sacred Mundum Trail in Nepal. Discover Kirat culture, Himalayan peaks, and ancient wisdom through an immersive digital pilgrimage. Best adventure tourism destination."
+    />
+    <meta
+      name="keywords"
+      content="Mundum Trail, Nepal Trekking, Kirat Culture, Adventure Tourism Nepal, Cultural Trekking, Silichung Peak, Nepal Destination, Himalayan Pilgrimage"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mundumtrail.com/" />
+    <meta
+      property="og:title"
+      content="Mundum Trail | Immersive Cultural Trekking in Nepal"
+    />
+    <meta
+      property="og:description"
+      content="A cinematic digital pilgrimage through Nepal's sacred Mundum Trail. Experience Kirat storytelling and pristine nature."
+    />
+    <meta
+      property="og:image"
+      content="C:\Users\Sangam\Downloads\mundumtrail\mundum_images\3.jpg"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TrekkingRoute",
+        "name": "Mundum Trail",
+        "description": "A sacred and historic trekking route in Eastern Nepal combining nature, mountains, and Kirat culture.",
+        "distance": "72 km",
+        "elevationGain": "4155m",
+        "location": "Eastern Nepal",
+        "touristType": "Adventure Tourism, Cultural Trekking",
+        "offers": {
+          "@type": "Offer",
+          "category": "Guided Tours"
+        }
+      }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --day-night-tint: rgba(0, 0, 0, 0);
+        --fog-opacity: 0.1;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+        background: #020602;
+        transition: background 1.5s ease;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .font-heritage {
+        font-family: 'Cinzel', serif;
+      }
+
+      /* Immersive Day-Night Overlay */
+      .day-night-overlay {
+        position: fixed;
+        inset: 0;
+        background: var(--day-night-tint);
+        pointer-events: none;
+        z-index: 80;
+        mix-blend-mode: multiply;
+        transition: background 1s ease;
+        will-change: background;
+      }
+
+      /* Multi-layered Atmospheric Fog */
+      .mist-layer {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 400%;
+        height: 100%;
+        background: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+        opacity: var(--fog-opacity);
+        pointer-events: none;
+        z-index: 5;
+        will-change: transform;
+      }
+
+      .mist-1 {
+        animation: drift 120s linear infinite;
+      }
+
+      .mist-2 {
+        animation: drift 180s linear infinite reverse;
+        opacity: calc(var(--fog-opacity) * 0.5);
+      }
+
+      @keyframes drift {
+        from {
+          transform: translate3d(0, 0, 0);
+        }
+
+        to {
+          transform: translate3d(-50%, 0, 0);
+        }
+      }
+
+      /* Footstep Animation Styles */
+      .footstep {
+        position: absolute;
+        width: 12px;
+        height: 24px;
+        background: rgba(217, 119, 6, 0.4);
+        border-radius: 40% 40% 50% 50%;
+        filter: blur(2px);
+        opacity: 0;
+        transform: scale(0.5);
+        pointer-events: none;
+        will-change: transform, opacity;
+      }
+
+      .footstep-left {
+        clip-path: inset(0 50% 0 0);
+      }
+
+      .footstep-right {
+        clip-path: inset(0 0 0 50%);
+        margin-top: 15px;
+      }
+
+      .animate-walk {
+        animation: walk-appear 2s forwards ease-out;
+      }
+
+      @keyframes walk-appear {
+        0% {
+          opacity: 0;
+          transform: translate3d(0, 10px, 0) scale(0.3);
+        }
+
+        20% {
+          opacity: 0.6;
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+
+        100% {
+          opacity: 0;
+          transform: translate3d(0, -20px, 0) scale(1.2);
+        }
+      }
+
+      /* Swaying Prayer Flags Animation */
+      .sway {
+        animation: sway 3s ease-in-out infinite alternate;
+        transform-origin: top center;
+        will-change: transform;
+      }
+
+      @keyframes sway {
+        from {
+          transform: rotate(-2deg);
+        }
+
+        to {
+          transform: rotate(2deg);
+        }
+      }
+
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: #020602;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #d97706;
+      }
+
+      /* Responsive spacing utilities */
+      .section-padding {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+      }
+
+      @media (min-width: 768px) {
+        .section-padding {
+          padding-top: 8rem;
+          padding-bottom: 8rem;
+        }
+      }
+
+      @keyframes shimmer {
+        0% {
+          transform: translateX(-100%);
+        }
+
+        100% {
+          transform: translateX(100%);
+        }
+      }
+
+      @keyframes glow {
+        0% {
+          box-shadow: 0 0 5px #d97706;
+        }
+
+        50% {
+          box-shadow: 0 0 20px #d97706;
+        }
+
+        100% {
+          box-shadow: 0 0 5px #d97706;
+        }
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "react/": "https://esm.sh/react@^19.2.3/",
+          "react": "https://esm.sh/react@^19.2.3",
+          "recharts": "https://esm.sh/recharts@^3.6.0",
+          "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+          "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+
+  <body class="bg-[#020602] text-emerald-50 selection:bg-[#d97706]/30">
+    <div class="day-night-overlay"></div>
+    <div class="mist-layer mist-1"></div>
+    <div class="mist-layer mist-2"></div>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
